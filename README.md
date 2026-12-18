@@ -1,34 +1,55 @@
-### Hi, I'm AK 👋
+<!-- The cards in assets/ are redrawn every 6 hours by .github/workflows/refresh.yml from the GitHub API.
+     Edit profile.config.json to change the projects, areas or stack. -->
 
-I'm Akshay Kumaran, a software engineer in Atlanta. I build the systems that decide whether an AI agent did the right thing: evals, replay tests and **verdict engines** that answer *allow*, *block* or *route to a human*, with citations. Underneath that, I like distributed backends that stay correct when things go wrong.
+<a href="https://akshaykumaran705.github.io">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Akshay Kumaran (AK). I build the systems that decide whether an AI agent did the right thing." src="assets/hero-light.svg" width="100%">
+</picture>
+</a>
 
-```text
-$ verdict evaluate --subject "AK"
-  span  day job       voice agent testing and evals on NCR Voyix's hyperautomation team
-  span  building      Tripwire: catch silent agent failures, turn them into CI tests
-  span  range         Go · Rust · TypeScript · Python · Java
-verdict  ALLOW
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="Live GitHub activity for the last 12 months, with a contribution heatmap" src="assets/stats-light.svg" width="100%">
+</picture>
 
-**Right now**
-- Building **Tripwire**, which reads an agent's OpenTelemetry traces, finds runs that "succeeded" but failed the user (swallowed tool errors, tool loops, lost context, made-up numbers), clusters them, and turns any one into a replay test. The repo is private for now.
-- Building **Gantry**, an event-driven delivery platform for agents in Go: registry, eval runs, a verdict engine that gates promotion, canary deploys with shadow replay.
-- Practicing system design and DSA every week.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
+  <img alt="Open-source repos I've contributed to, with merged pull request counts" src="assets/oss-light.svg" width="100%">
+</picture>
 
-**Things I've built**
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img alt="Languages across my public repos" src="assets/languages-light.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="My most recent public GitHub activity" src="assets/activity-light.svg" width="49%">
+</picture>
+</p>
 
-| Project | What it is | Stack |
-|---|---|---|
-| [Trawl](https://github.com/akshaykumaran705/trawl) | Distributed web crawler | Rust, TypeScript, Playwright |
-| Project Odyssey | Clinical AI with a deterministic safety rules engine checking every answer | Python, FastAPI, MCP, Whisper |
-| Autoscaling Control Plane | Dependency-aware Kubernetes autoscaler that caps concurrency instead of scaling out | Go, NATS JetStream, Temporal, OPA |
-| Preflight *(in progress)* | Agentic App Store policy review | Python, LangGraph, Go, Swift |
-| LedgerFlow *(in progress)* | Payments and ledger backend | Java, Spring Boot, Postgres |
-| ForgeOS *(early)* | AI-native platform layer for Linux | Rust |
+<a href="https://akshaykumaran705.github.io/#projects">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <img alt="Projects: Tripwire, Gantry, Trawl, Project Odyssey, Autoscaling Control Plane, Preflight, LedgerFlow, ForgeOS" src="assets/projects-light.svg" width="100%">
+</picture>
+</a>
 
-Hackathon builds include **Plexus** (an MCP `check_action` verdict tool for Slack), **ENGRAM** (truth maintenance on CockroachDB) and **FUSEBOX** (lineage-aware PR blocking for ML schemas).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/areas-dark.svg">
+  <img alt="Areas of work: agent reliability, verdict engines, distributed backends, data and analytics" src="assets/areas-light.svg" width="100%">
+</picture>
 
-**Toolbox:** Go · Rust · TypeScript · Python · Java · PostgreSQL · ClickHouse · NATS · Temporal · Kubernetes · OpenTelemetry · MCP · LangGraph · Next.js
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack: Go, Rust, TypeScript, Python, Java, MCP, LangGraph, PostgreSQL, ClickHouse, NATS, Temporal, Kubernetes, OpenTelemetry and more" src="assets/stack-light.svg" width="100%">
+</picture>
 
-MS Applied Data Analytics, Boston University · B.Tech CS, VIT  
-[akshaykumaran705.github.io](https://akshaykumaran705.github.io) · [LinkedIn](https://www.linkedin.com/in/akshay-kumaran-venkatesan-a179b5112)
+<p align="center">
+  <a href="https://akshaykumaran705.github.io"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/akshay-kumaran-venkatesan-a179b5112"><b>LinkedIn</b></a> ·
+  <a href="https://github.com/akshaykumaran705/trawl"><b>Trawl</b></a>
+  <br>
+  <sub>MS Applied Data Analytics, Boston University · B.Tech CS, VIT · Atlanta</sub>
+</p>

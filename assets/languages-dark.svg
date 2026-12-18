@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="270" viewBox="0 0 412 270" role="img">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f1f1ef}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.s{fill:#a3a3a0}.h{font-weight:700;letter-spacing:-.02em}@keyframes grow{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style>
+<rect x="1" y="1" width="410" height="268" rx="18" fill="#0a0a0a" stroke="#262626" stroke-width="1.5"/>
+<text x="28" y="48" class="h" font-size="20">Languages</text><text x="384" y="48" class="s" font-size="12" text-anchor="end">my public repos</text>
+<rect x="28" y="78" width="356" height="14" rx="7" fill="#1b1f1d"/><text x="28" y="132" font-size="14">Shows the mix across public repos,</text><text x="28" y="154" class="s" font-size="14">by bytes, once they sync.</text></svg>

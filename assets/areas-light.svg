@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0b0b0b}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{fill:#545454}
+.a{fill:#1f9d5b}
+.h{font-weight:700;letter-spacing:-.02em}
+@keyframes in{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect x="1" y="1" width="838" height="212" rx="18" fill="#ffffff" stroke="#e4e4e0" stroke-width="1.5"/>
+<text x="32" y="48" class="h" font-size="22">Areas of work</text><g style="opacity:0;animation:in .4s 0.00s forwards"><rect x="32" y="70" width="183.5" height="118" rx="14" fill="#b8f5d0" stroke="#b8f5d0"/>
+<text x="48" y="98" font-size="14.5" font-weight="700" style="fill:#0b0b0b">Agent reliability</text>
+<text x="48" y="121" font-size="13" style="fill:#0b0b0b">Evals, LLM judges</text><text x="48" y="139" font-size="13" style="fill:#0b0b0b">and replay tests for</text><text x="48" y="157" font-size="13" style="fill:#0b0b0b">agents that fail</text><text x="48" y="175" font-size="13" style="fill:#0b0b0b">quietly.</text></g><g style="opacity:0;animation:in .4s 0.12s forwards"><rect x="229.5" y="70" width="183.5" height="118" rx="14" fill="none" stroke="#e4e4e0"/>
+<text x="245.5" y="98" font-size="14.5" font-weight="700" style="fill:#0b0b0b">Verdict engines</text>
+<text x="245.5" y="121" font-size="13" style="fill:#545454">Allow, block or</text><text x="245.5" y="139" font-size="13" style="fill:#545454">route to a human,</text><text x="245.5" y="157" font-size="13" style="fill:#545454">with a citation for</text><text x="245.5" y="175" font-size="13" style="fill:#545454">each call.</text></g><g style="opacity:0;animation:in .4s 0.24s forwards"><rect x="427" y="70" width="183.5" height="118" rx="14" fill="none" stroke="#e4e4e0"/>
+<text x="443" y="98" font-size="14.5" font-weight="700" style="fill:#0b0b0b">Distributed backends</text>
+<text x="443" y="121" font-size="13" style="fill:#545454">Queues, workflows</text><text x="443" y="139" font-size="13" style="fill:#545454">and control planes</text><text x="443" y="157" font-size="13" style="fill:#545454">that hold up under</text><text x="443" y="175" font-size="13" style="fill:#545454">load.</text></g><g style="opacity:0;animation:in .4s 0.36s forwards"><rect x="624.5" y="70" width="183.5" height="118" rx="14" fill="none" stroke="#e4e4e0"/>
+<text x="640.5" y="98" font-size="14.5" font-weight="700" style="fill:#0b0b0b">Data and analytics</text>
+<text x="640.5" y="121" font-size="13" style="fill:#545454">Dashboards on</text><text x="640.5" y="139" font-size="13" style="fill:#545454">Databricks, BigQuery</text><text x="640.5" y="157" font-size="13" style="fill:#545454">and Power BI.</text></g>
+</svg>

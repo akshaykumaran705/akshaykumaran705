@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0b0b0b}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{fill:#545454}
+.a{fill:#1f9d5b}
+.h{font-weight:700;letter-spacing:-.02em}
+@keyframes rot{0%{opacity:0;transform:translateY(8px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes in{to{opacity:1}}
+.tl{opacity:0;animation:in .3s forwards}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rot{opacity:0!important}.rot0{opacity:1!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<rect x="1" y="1" width="838" height="260" rx="18" fill="#ffffff" stroke="#e4e4e0" stroke-width="1.5"/>
+
+<rect x="470" y="36" width="338" height="204" rx="14" fill="#0b0b0b" stroke="#1f1f1f"/>
+<circle cx="488" cy="53" r="5" fill="#b8f5d0"/><circle cx="504" cy="53" r="5" fill="#2c2c2c"/><circle cx="520" cy="53" r="5" fill="#2c2c2c"/>
+<text x="536" y="57" class="m" font-size="11" style="fill:#8a8a86">verdict-engine</text>
+<text class="m tl" x="490" y="86" font-size="12.5" style="animation-delay:0.5s"><tspan fill="#b8f5d0">$ </tspan><tspan fill="#e9e9e6">verdict evaluate --subject &quot;AK&quot;</tspan></text><text class="m tl" x="490" y="108" font-size="12.5" style="animation-delay:0.95s"><tspan fill="#7d7d79">span </tspan><tspan fill="#e9e9e6">agent evals in production</tspan></text><text class="m tl" x="490" y="130" font-size="12.5" style="animation-delay:1.4s"><tspan fill="#7d7d79">span </tspan><tspan fill="#e9e9e6">Tripwire · Gantry · Trawl</tspan></text><text class="m tl" x="490" y="152" font-size="12.5" style="animation-delay:1.85s"><tspan fill="#7d7d79">span </tspan><tspan fill="#e9e9e6">Go · Rust · TS · Python · Java</tspan></text><text class="m tl" x="490" y="174" font-size="12.5" style="animation-delay:2.3s"><tspan fill="#7d7d79">judge </tspan><tspan fill="#e9e9e6">3 runs · 3 agree</tspan></text>
+<g class="tl" style="animation-delay:3.05s"><text class="m" x="490" y="212" font-size="12.5" style="fill:#b8f5d0">verdict</text>
+<rect x="552" y="198" width="62" height="20" rx="4" fill="#b8f5d0"/><text class="m h" x="583" y="212" font-size="12.5" text-anchor="middle" style="fill:#0b0b0b">ALLOW</text>
+<rect x="622" y="201" width="8" height="14" fill="#b8f5d0" style="animation:blink 1s steps(1) infinite"/></g>
+<text x="32" y="58" class="s" font-size="15">Hi, I'm AK</text>
+<text x="32" y="102" class="h" font-size="40">Akshay Kumaran</text>
+<text x="32" y="138" font-size="19">I build the systems that decide whether</text><text x="32" y="164" font-size="19">an AI agent did the right thing.</text>
+<text x="32" y="202" class="s" font-size="15">Now working on</text>
+<g transform="translate(160 202)"><text x="0" y="0" class="a h rot rot0" font-size="19" style="opacity:0;animation:rot 10s 0s infinite">verdict engines</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 2.5s infinite">agent evals</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 5s infinite">distributed systems</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 7.5s infinite">Tripwire</text></g>
+<g transform="translate(38 236)"><circle r="5" fill="#1f9d5b"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<circle r="5" fill="none" stroke="#1f9d5b"><animate attributeName="r" values="5;11" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="14" y="4.5" class="s m" font-size="12">live · stats sync every 6 hours</text></g>
+</svg>

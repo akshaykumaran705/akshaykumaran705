@@ -1,0 +1,32 @@
+{
+  "login": "akshaykumaran705",
+  "name": "Akshay Kumaran",
+  "handle": "AK",
+  "tagline": "I build the systems that decide whether an AI agent did the right thing.",
+  "focus": ["verdict engines", "agent evals", "distributed systems", "Tripwire"],
+  "site": "https://akshaykumaran705.github.io",
+  "linkedin": "https://www.linkedin.com/in/akshay-kumaran-venkatesan-a179b5112",
+  "areas": [
+    {"title": "Agent reliability", "text": "Evals, LLM judges and replay tests for agents that fail quietly."},
+    {"title": "Verdict engines", "text": "Allow, block or route to a human, with a citation for each call."},
+    {"title": "Distributed backends", "text": "Queues, workflows and control planes that hold up under load."},
+    {"title": "Data and analytics", "text": "Dashboards on Databricks, BigQuery and Power BI."}
+  ],
+  "projects": [
+    {"name": "Tripwire", "status": "MVP built", "line": "Finds agent runs that looked fine but failed the user, and turns them into CI tests.", "stack": "TypeScript · Postgres · OTel · Python"},
+    {"name": "Gantry", "status": "In progress", "line": "Event-driven delivery for agents: evals, a verdict gate, canary with shadow replay.", "stack": "Go · event-driven"},
+    {"name": "Trawl", "repo": "trawl", "status": "Public", "line": "A distributed web crawler.", "stack": "Rust · TypeScript · Playwright"},
+    {"name": "Project Odyssey", "status": "Built", "line": "Clinical AI where a rules engine checks every model answer before anyone sees it.", "stack": "Python · FastAPI · MCP"},
+    {"name": "Autoscaling Control Plane", "status": "Built", "line": "Kubernetes autoscaler that caps concurrency when downstream services saturate.", "stack": "Go · NATS · Temporal · OPA"},
+    {"name": "Preflight", "status": "In progress", "line": "Agentic App Store policy review for iOS submissions.", "stack": "Python · LangGraph · Go · Swift"},
+    {"name": "LedgerFlow", "status": "In progress", "line": "Payments and ledger backend, schema first.", "stack": "Java · Spring Boot · Postgres"},
+    {"name": "ForgeOS", "status": "Early", "line": "AI-native platform layer for Linux: hardware, local models, agents.", "stack": "Rust · Cargo workspace"}
+  ],
+  "stack": [
+    {"group": "Languages", "items": ["Go", "Rust", "TypeScript", "Python", "Java", "C#", "SQL"]},
+    {"group": "Agents", "items": ["MCP", "LangGraph", "LLM-as-judge", "Replay tests", "RAG", "CX Agent Studio"]},
+    {"group": "Backend", "items": ["Fastify", "FastAPI", "Spring Boot", "PostgreSQL", "ClickHouse", "CockroachDB"]},
+    {"group": "Infra", "items": ["NATS", "Temporal", "Kubernetes", "OPA", "OpenTelemetry", "Docker"]},
+    {"group": "Data", "items": ["Databricks", "BigQuery", "Power BI", "XGBoost"]}
+  ]
+}
