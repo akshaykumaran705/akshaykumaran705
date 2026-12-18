@@ -85,10 +85,16 @@ async function fetchStats() {
   }
 
   // Languages across my own public repos, by bytes.
+  // Counted by repos rather than bytes, so one big vendored repo can't drown out the rest.
+  const SKIP = new Set(['HTML', 'CSS', 'SCSS', 'Jupyter Notebook', 'Dockerfile', 'Makefile', 'Nix', 'Mako', 'Procfile', 'Batchfile']);
   const langs = new Map();
-  for (const r of user.repositories.nodes) for (const e of r.languages.edges) {
-    const l = langs.get(e.node.name) || { name: e.node.name, color: e.node.color || '#888888', bytes: 0 };
-    l.bytes += e.size; langs.set(e.node.name, l);
+  for (const r of user.repositories.nodes) {
+    const total = r.languages.edges.reduce((s, e) => s + e.size, 0) || 1;
+    for (const e of r.languages.edges) {
+      if (SKIP.has(e.node.name) || e.size / total < 0.05) continue;
+      const l = langs.get(e.node.name) || { name: e.node.name, color: e.node.color || '#888888', repos: 0, bytes: 0 };
+      l.repos++; l.bytes += e.size; langs.set(e.node.name, l);
+    }
   }
 
   // Recent public activity.
@@ -104,7 +110,6 @@ async function fetchStats() {
       else if (e.type === 'ReleaseEvent') what = 'published a release';
       else if (e.type === 'PullRequestReviewEvent') what = 'reviewed a pull request';
       else if (e.type === 'IssuesEvent') what = `${e.payload?.action} an issue`;
-      else if (e.type === 'WatchEvent') what = 'starred';
       if (what) events.push({ what, repo, at: e.created_at });
       if (events.length >= 6) break;
     }
@@ -124,8 +129,8 @@ async function fetchStats() {
       ossRepos: oss.size, mergedPRs, openPRs,
     },
     calendar: cc.contributionCalendar.weeks.map(w => w.contributionDays.map(d => d.contributionCount)),
-    oss: [...oss.values()].sort((a, b) => b.merged - a.merged || b.stars - a.stars),
-    languages: [...langs.values()].sort((a, b) => b.bytes - a.bytes),
+    oss: [...oss.values()].sort((a, b) => b.merged - a.merged || b.open - a.open || b.stars - a.stars),
+    languages: [...langs.values()].sort((a, b) => b.repos - a.repos || b.bytes - a.bytes),
     repos: Object.fromEntries(user.repositories.nodes.map(r => [r.name.toLowerCase(), { stars: r.stargazerCount, pushedAt: r.pushedAt, url: r.url }])),
     events,
   };
@@ -268,19 +273,21 @@ function ossCard(t) {
   const rows = (stats?.oss || []).slice(0, 6);
   const h = rows.length ? 108 + rows.length * 46 : 170;
   const T = stats?.totals;
-  const sub = T ? `${T.ossRepos} repo${T.ossRepos === 1 ? '' : 's'} · ${T.mergedPRs} merged PR${T.mergedPRs === 1 ? '' : 's'}${T.openPRs ? ` · ${T.openPRs} open` : ''}` : 'waiting for first sync';
-  const maxM = Math.max(1, ...rows.map(r => r.merged));
+  const sub = T ? [`${T.ossRepos} repo${T.ossRepos === 1 ? '' : 's'}`, T.mergedPRs && `${T.mergedPRs} merged PR${T.mergedPRs === 1 ? '' : 's'}`, T.openPRs && `${T.openPRs} open PR${T.openPRs === 1 ? '' : 's'} in review`].filter(Boolean).join(' · ') : 'waiting for first sync';
+  const maxM = Math.max(1, ...rows.map(r => r.merged + r.open));
   const body = rows.length ? rows.map((r, i) => {
-    const y = 92 + i * 46, bw = 160 * (r.merged / maxM);
+    const y = 92 + i * 46, bw = 160 * (r.merged / maxM), ow = 160 * (r.open / maxM);
+    const label = [r.merged && `${r.merged} merged`, r.open && `${r.open} in review`].filter(Boolean).join(' · ') || 'contributed';
     return `<g style="opacity:0;animation:in .4s ${(i * 0.12).toFixed(2)}s forwards">
 <circle cx="40" cy="${y - 5}" r="6" fill="${x(r.color || t.soft)}"/>
 <text x="56" y="${y}" font-size="16" font-weight="600">${x(r.repo)}</text>
 <text x="56" y="${y + 18}" class="s" font-size="12.5">${x(r.lang || '')}${r.lang ? ' · ' : ''}★ ${x(fmt(r.stars))}</text>
-<rect x="${W - 292}" y="${y - 12}" width="160" height="10" rx="5" fill="${t.empty}"/>
-<rect x="${W - 292}" y="${y - 12}" width="${Math.max(bw, r.merged ? 10 : 0).toFixed(1)}" height="10" rx="5" fill="${t.accent}"/>
-<text x="${W - 32}" y="${y - 3}" font-size="13" text-anchor="end" class="m">${r.merged} merged</text>
+<rect x="${W - 372}" y="${y - 12}" width="160" height="10" rx="5" fill="${t.empty}"/>
+${ow ? `<rect x="${W - 372}" y="${y - 12}" width="${Math.max(bw + ow, 10).toFixed(1)}" height="10" rx="5" fill="${t.accent}" fill-opacity=".35"/>` : ''}
+${bw ? `<rect x="${W - 372}" y="${y - 12}" width="${Math.max(bw, 10).toFixed(1)}" height="10" rx="5" fill="${t.accent}"/>` : ''}
+<text x="${W - 32}" y="${y - 3}" font-size="12.5" text-anchor="end" class="m">${x(label)}</text>
 </g>`;
-  }).join('') : `<text x="32" y="98" font-size="16">${stats ? 'No merged contributions to other people\u2019s repos yet.' : 'Contributions to other people\u2019s repos show up here.'}</text>
+  }).join('') : `<text x="32" y="98" font-size="16">${stats ? 'No contributions to other people\u2019s public repos yet.' : 'Contributions to other people\u2019s repos show up here.'}</text>
 <text x="32" y="124" class="s" font-size="14">This list fills in by itself, with merged PR counts, as contributions land.</text>`;
   return svg(h, t, title(t, 'Open source', sub) + body, '@keyframes in{to{opacity:1}}');
 }
@@ -297,17 +304,17 @@ ${body}</svg>
 }
 function langCard(t) {
   const h = 270, langs = (stats?.languages || []).slice(0, 6);
-  const total = langs.reduce((s, l) => s + l.bytes, 0);
+  const val = l => l.repos ?? l.bytes, total = langs.reduce((s, l) => s + val(l), 0);
   let bx = 28;
   const bar = langs.map(l => {
-    const w = (l.bytes / total) * 356, r = `<rect x="${bx.toFixed(1)}" y="78" width="${Math.max(w - 2, 1).toFixed(1)}" height="14" fill="${x(l.color)}" style="transform-origin:${bx}px 0;transform:scaleX(0);animation:grow .8s ease-out forwards"/>`;
+    const w = (val(l) / total) * 356, r = `<rect x="${bx.toFixed(1)}" y="78" width="${Math.max(w - 2, 1).toFixed(1)}" height="14" fill="${x(l.color)}" style="transform-origin:${bx}px 0;transform:scaleX(0);animation:grow .8s ease-out forwards"/>`;
     bx += w; return r;
   }).join('');
   const legend = langs.map((l, i) => {
     const cx = 28 + (i % 2) * 180, cy = 128 + Math.floor(i / 2) * 32;
-    return `<circle cx="${cx + 6}" cy="${cy - 5}" r="6" fill="${x(l.color)}"/><text x="${cx + 20}" y="${cy}" font-size="14">${x(l.name)}</text><text x="${cx + 168}" y="${cy}" class="s m" font-size="12" text-anchor="end">${((l.bytes / total) * 100).toFixed(1)}%</text>`;
+    return `<circle cx="${cx + 6}" cy="${cy - 5}" r="6" fill="${x(l.color)}"/><text x="${cx + 20}" y="${cy}" font-size="14">${x(l.name)}</text><text x="${cx + 168}" y="${cy}" class="s m" font-size="12" text-anchor="end">${l.repos != null ? `${l.repos} repo${l.repos === 1 ? '' : 's'}` : ((l.bytes / total) * 100).toFixed(1) + '%'}</text>`;
   }).join('');
-  const body = `<text x="28" y="48" class="h" font-size="20">Languages</text><text x="384" y="48" class="s" font-size="12" text-anchor="end">my public repos</text>
+  const body = `<text x="28" y="48" class="h" font-size="20">Languages</text><text x="384" y="48" class="s" font-size="12" text-anchor="end">across my public repos</text>
 ${langs.length ? `<clipPath id="c"><rect x="28" y="78" width="356" height="14" rx="7"/></clipPath><g clip-path="url(#c)">${bar}</g>${legend}`
     : `<rect x="28" y="78" width="356" height="14" rx="7" fill="${t.empty}"/><text x="28" y="132" font-size="14">Shows the mix across public repos,</text><text x="28" y="154" class="s" font-size="14">by bytes, once they sync.</text>`}`;
   return half(t, h, body, '@keyframes grow{to{transform:scaleX(1)}}');

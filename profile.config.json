@@ -16,8 +16,8 @@
     {"name": "Tripwire", "status": "MVP built", "line": "Finds agent runs that looked fine but failed the user, and turns them into CI tests.", "stack": "TypeScript · Postgres · OTel · Python"},
     {"name": "Gantry", "status": "In progress", "line": "Event-driven delivery for agents: evals, a verdict gate, canary with shadow replay.", "stack": "Go · event-driven"},
     {"name": "Trawl", "repo": "trawl", "status": "Public", "line": "A distributed web crawler.", "stack": "Rust · TypeScript · Playwright"},
-    {"name": "Project Odyssey", "status": "Built", "line": "Clinical AI where a rules engine checks every model answer before anyone sees it.", "stack": "Python · FastAPI · MCP"},
-    {"name": "Autoscaling Control Plane", "status": "Built", "line": "Kubernetes autoscaler that caps concurrency when downstream services saturate.", "stack": "Go · NATS · Temporal · OPA"},
+    {"name": "Project Odyssey", "repo": "projectodyssey", "status": "Built", "line": "Clinical AI where a rules engine checks every model answer before anyone sees it.", "stack": "Python · FastAPI · MCP"},
+    {"name": "Autoscaling Control Plane", "repo": "auto-scaling-system", "status": "Built", "line": "Kubernetes autoscaler that caps concurrency when downstream services saturate.", "stack": "Go · NATS · Temporal · OPA"},
     {"name": "Preflight", "status": "In progress", "line": "Agentic App Store policy review for iOS submissions.", "stack": "Python · LangGraph · Go · Swift"},
     {"name": "LedgerFlow", "status": "In progress", "line": "Payments and ledger backend, schema first.", "stack": "Java · Spring Boot · Postgres"},
     {"name": "ForgeOS", "status": "Early", "line": "AI-native platform layer for Linux: hardware, local models, agents.", "stack": "Rust · Cargo workspace"}
