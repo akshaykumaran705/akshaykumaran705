@@ -1,8 +1,8 @@
 {
   "syncedAt": "2026-12-18T12:00:00Z",
   "totals": {
-    "contributions": 217,
-    "commits": 71,
+    "contributions": 218,
+    "commits": 72,
     "prs": 17,
     "reviews": 0,
     "issues": 0,
@@ -483,7 +483,7 @@
       1,
       0,
       0,
-      8
+      9
     ]
   ],
   "oss": [
@@ -495,15 +495,6 @@
       "color": "#3572A5",
       "merged": 0,
       "open": 1
-    },
-    {
-      "repo": "browser-use/browser-use",
-      "url": "https://github.com/browser-use/browser-use",
-      "stars": 123839,
-      "lang": "Python",
-      "color": "#3572A5",
-      "merged": 0,
-      "open": 0
     },
     {
       "repo": "FlowiseAI/Flowise",
@@ -522,93 +513,65 @@
       "color": "#3178c6",
       "merged": 0,
       "open": 1
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "stars": 123838,
+      "lang": "Python",
+      "color": "#3572A5",
+      "merged": 0,
+      "open": 0
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "bytes": 25453702
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
+      "repos": 10,
       "bytes": 2039809
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "repos": 8,
+      "bytes": 25404381
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 1027210
+      "repos": 5,
+      "bytes": 713028
     },
     {
       "name": "PLpgSQL",
       "color": "#336790",
+      "repos": 1,
       "bytes": 603692
     },
     {
       "name": "Go",
       "color": "#00ADD8",
+      "repos": 1,
       "bytes": 381811
-    },
-    {
-      "name": "Jupyter Notebook",
-      "color": "#DA5B0B",
-      "bytes": 381339
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 253111
-    },
-    {
-      "name": "HTML",
-      "color": "#e34c26",
-      "bytes": 240391
     },
     {
       "name": "Rust",
       "color": "#dea584",
+      "repos": 1,
       "bytes": 152372
     },
     {
       "name": "Java",
       "color": "#b07219",
+      "repos": 1,
       "bytes": 113339
-    },
-    {
-      "name": "PowerShell",
-      "color": "#012456",
-      "bytes": 9033
-    },
-    {
-      "name": "Shell",
-      "color": "#89e051",
-      "bytes": 5362
     },
     {
       "name": "R",
       "color": "#198CE7",
+      "repos": 1,
       "bytes": 4140
-    },
-    {
-      "name": "Dockerfile",
-      "color": "#384d54",
-      "bytes": 3627
-    },
-    {
-      "name": "Makefile",
-      "color": "#427819",
-      "bytes": 1595
-    },
-    {
-      "name": "Mako",
-      "color": "#7e858d",
-      "bytes": 1270
-    },
-    {
-      "name": "Nix",
-      "color": "#7e7eff",
-      "bytes": 975
     }
   ],
   "repos": {
@@ -730,19 +693,9 @@
       "at": "2026-12-18T20:30:42Z"
     },
     {
-      "what": "starred",
-      "repo": "mksglu/context-mode",
-      "at": "2026-12-14T17:08:04Z"
-    },
-    {
       "what": "pushed 1 commit",
       "repo": "akshaykumaran705/trawl",
       "at": "2026-12-11T01:44:04Z"
-    },
-    {
-      "what": "starred",
-      "repo": "akshaykumaran705/trawl",
-      "at": "2026-12-11T15:04:43Z"
     }
   ]
 }
