@@ -3,4 +3,12 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}</style>
 <rect x="1" y="1" width="410" height="268" rx="18" fill="#0a0a0a" stroke="#262626" stroke-width="1.5"/>
 <text x="28" y="48" class="h" font-size="20">Recent activity</text>
-<text x="28" y="92" font-size="14">Public pushes, PRs and releases</text><text x="28" y="114" class="s" font-size="14">appear here as they happen.</text></svg>
+<g style="opacity:0;animation:in .35s 0.00s forwards"><circle cx="34" cy="81" r="4" fill="#b8f5d0"/>
+<text x="48" y="86" font-size="13.5">opened a pull request <tspan class="s">in</tspan> google/adk-js</text>
+<text x="48" y="101" class="s" font-size="11.5">today</text></g><g style="opacity:0;animation:in .35s 0.15s forwards"><circle cx="34" cy="119" r="4" fill="#b8f5d0"/>
+<text x="48" y="124" font-size="13.5">starred <tspan class="s">in</tspan> mksglu/context-mode</text>
+<text x="48" y="139" class="s" font-size="11.5">4 days ago</text></g><g style="opacity:0;animation:in .35s 0.30s forwards"><circle cx="34" cy="157" r="4" fill="#b8f5d0"/>
+<text x="48" y="162" font-size="13.5">pushed 1 commit <tspan class="s">in</tspan> akshaykumaran705/trawl</text>
+<text x="48" y="177" class="s" font-size="11.5">7 days ago</text></g><g style="opacity:0;animation:in .35s 0.45s forwards"><circle cx="34" cy="195" r="4" fill="#b8f5d0"/>
+<text x="48" y="200" font-size="13.5">starred <tspan class="s">in</tspan> akshaykumaran705/trawl</text>
+<text x="48" y="215" class="s" font-size="11.5">7 days ago</text></g></svg>

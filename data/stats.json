@@ -1,0 +1,748 @@
+{
+  "syncedAt": "2026-12-18T12:00:00Z",
+  "totals": {
+    "contributions": 217,
+    "commits": 71,
+    "prs": 17,
+    "reviews": 0,
+    "issues": 0,
+    "publicRepos": 22,
+    "stars": 1,
+    "ossRepos": 4,
+    "mergedPRs": 0,
+    "openPRs": 3
+  },
+  "calendar": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      2,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      7,
+      3,
+      7,
+      0,
+      14
+    ],
+    [
+      0,
+      6,
+      0,
+      7,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      5,
+      3,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      6,
+      0,
+      2,
+      33,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      8,
+      0,
+      2,
+      14,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      8
+    ]
+  ],
+  "oss": [
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "stars": 274221,
+      "lang": "Python",
+      "color": "#3572A5",
+      "merged": 0,
+      "open": 1
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "stars": 123839,
+      "lang": "Python",
+      "color": "#3572A5",
+      "merged": 0,
+      "open": 0
+    },
+    {
+      "repo": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "stars": 55622,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "merged": 0,
+      "open": 1
+    },
+    {
+      "repo": "google/adk-js",
+      "url": "https://github.com/google/adk-js",
+      "stars": 1534,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "merged": 0,
+      "open": 1
+    }
+  ],
+  "languages": [
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 25453702
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 2039809
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 1027210
+    },
+    {
+      "name": "PLpgSQL",
+      "color": "#336790",
+      "bytes": 603692
+    },
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "bytes": 381811
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "bytes": 381339
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 253111
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 240391
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "bytes": 152372
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "bytes": 113339
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "bytes": 9033
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "bytes": 5362
+    },
+    {
+      "name": "R",
+      "color": "#198CE7",
+      "bytes": 4140
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "bytes": 3627
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "bytes": 1595
+    },
+    {
+      "name": "Mako",
+      "color": "#7e858d",
+      "bytes": 1270
+    },
+    {
+      "name": "Nix",
+      "color": "#7e7eff",
+      "bytes": 975
+    }
+  ],
+  "repos": {
+    "trawl": {
+      "stars": 1,
+      "pushedAt": "2026-12-11T12:17:59Z",
+      "url": "https://github.com/akshaykumaran705/trawl"
+    },
+    "akshay-kumaran-portfolio": {
+      "stars": 0,
+      "pushedAt": "2026-10-09T21:12:23Z",
+      "url": "https://github.com/akshaykumaran705/Akshay-Kumaran-Portfolio"
+    },
+    "wave-2.0": {
+      "stars": 0,
+      "pushedAt": "2026-04-28T20:44:27Z",
+      "url": "https://github.com/akshaykumaran705/wave-2.0"
+    },
+    "auto-scaling-system": {
+      "stars": 0,
+      "pushedAt": "2026-04-13T20:13:51Z",
+      "url": "https://github.com/akshaykumaran705/auto-scaling-system"
+    },
+    "smart-harvest-final": {
+      "stars": 0,
+      "pushedAt": "2026-03-25T21:48:52Z",
+      "url": "https://github.com/akshaykumaran705/smart-harvest-final"
+    },
+    "projectodyssey": {
+      "stars": 0,
+      "pushedAt": "2026-03-12T15:30:57Z",
+      "url": "https://github.com/akshaykumaran705/ProjectOdyssey"
+    },
+    "bu-transit": {
+      "stars": 0,
+      "pushedAt": "2026-02-23T18:39:07Z",
+      "url": "https://github.com/akshaykumaran705/BU-Transit"
+    },
+    "smart-harvest-bu": {
+      "stars": 0,
+      "pushedAt": "2026-01-27T04:16:02Z",
+      "url": "https://github.com/akshaykumaran705/smart-harvest-BU"
+    },
+    "flowpilot": {
+      "stars": 0,
+      "pushedAt": "2025-12-05T05:40:55Z",
+      "url": "https://github.com/akshaykumaran705/FlowPilot"
+    },
+    "flow-pilot-test": {
+      "stars": 0,
+      "pushedAt": "2025-12-04T06:45:35Z",
+      "url": "https://github.com/akshaykumaran705/flow-pilot-test"
+    },
+    "trading-view": {
+      "stars": 0,
+      "pushedAt": "2025-12-04T06:41:47Z",
+      "url": "https://github.com/akshaykumaran705/trading-view"
+    },
+    "fitness-app": {
+      "stars": 0,
+      "pushedAt": "2025-10-16T16:51:47Z",
+      "url": "https://github.com/akshaykumaran705/Fitness-App"
+    },
+    "akshaykumaran-portfolio": {
+      "stars": 0,
+      "pushedAt": "2025-08-20T23:15:32Z",
+      "url": "https://github.com/akshaykumaran705/akshaykumaran-portfolio"
+    },
+    "retailsync-secure-multi-tenant-real-time-retail-database-architecture": {
+      "stars": 0,
+      "pushedAt": "2025-08-14T06:06:49Z",
+      "url": "https://github.com/akshaykumaran705/RetailSync-Secure-Multi-Tenant-Real-Time-Retail-Database-Architecture"
+    },
+    "sync-retail-view": {
+      "stars": 0,
+      "pushedAt": "2025-08-11T22:01:05Z",
+      "url": "https://github.com/akshaykumaran705/sync-retail-view"
+    },
+    "wallet-watch": {
+      "stars": 0,
+      "pushedAt": "2025-07-01T18:13:04Z",
+      "url": "https://github.com/akshaykumaran705/wallet-watch"
+    },
+    "employee_project": {
+      "stars": 0,
+      "pushedAt": "2025-06-18T20:31:39Z",
+      "url": "https://github.com/akshaykumaran705/employee_project"
+    },
+    "preswal": {
+      "stars": 0,
+      "pushedAt": "2025-04-24T06:31:02Z",
+      "url": "https://github.com/akshaykumaran705/preswal"
+    },
+    "budget-buddy-an-efficient-budget-tracking-system": {
+      "stars": 0,
+      "pushedAt": "2024-12-31T03:46:35Z",
+      "url": "https://github.com/akshaykumaran705/Budget-Buddy-An-efficient-budget-tracking-system"
+    },
+    "insurance-cost-prediction-using-multilinear-regression": {
+      "stars": 0,
+      "pushedAt": "2024-12-31T03:32:37Z",
+      "url": "https://github.com/akshaykumaran705/Insurance-Cost-Prediction-using-Multilinear-Regression"
+    },
+    "smart-taxi-system-using-ai": {
+      "stars": 0,
+      "pushedAt": "2023-09-29T17:27:29Z",
+      "url": "https://github.com/akshaykumaran705/Smart-Taxi-System-using-AI"
+    },
+    "email-spam-classification-using-hybrid-model": {
+      "stars": 0,
+      "pushedAt": "2023-09-08T14:48:32Z",
+      "url": "https://github.com/akshaykumaran705/Email-Spam-Classification-using-Hybrid-Model"
+    }
+  },
+  "events": [
+    {
+      "what": "opened a pull request",
+      "repo": "google/adk-js",
+      "at": "2026-12-18T20:30:42Z"
+    },
+    {
+      "what": "starred",
+      "repo": "mksglu/context-mode",
+      "at": "2026-12-14T17:08:04Z"
+    },
+    {
+      "what": "pushed 1 commit",
+      "repo": "akshaykumaran705/trawl",
+      "at": "2026-12-11T01:44:04Z"
+    },
+    {
+      "what": "starred",
+      "repo": "akshaykumaran705/trawl",
+      "at": "2026-12-11T15:04:43Z"
+    }
+  ]
+}
