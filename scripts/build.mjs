@@ -244,7 +244,7 @@ function statsCard(t) {
   const T = stats?.totals;
   const cells = [
     ['contributions', T?.contributions], ['commits', T?.commits], ['pull requests', T?.prs],
-    ['reviews', T?.reviews], ['repos contributed to', T?.ossRepos],
+    ['public repos', T?.publicRepos], ['repos contributed to', T?.ossRepos],
   ];
   const cw = (W - 64) / cells.length;
   const nums = cells.map(([k, v], i) => `<g transform="translate(${32 + i * cw} 78)">
@@ -256,7 +256,8 @@ function statsCard(t) {
   const size = 11, gap = 3, hx = 32, hy = 168;
   const lvl = c => c === 0 ? 0 : Math.min(4, 1 + Math.floor((c / max) * 3.999));
   let k = 0;
-  const sq = weeks.map((w, wi) => w.map((c, di) => {
+  const sq = weeks.map((w, wi) => w.map((c, d0) => {
+    const di = wi === 0 ? d0 + 7 - w.length : d0;
     const d = (k++ % 53) * 0.012;
     return `<rect x="${hx + wi * (size + gap)}" y="${hy + di * (size + gap)}" width="${size}" height="${size}" rx="2.5" fill="${t.heat[lvl(c)]}" style="opacity:0;animation:in .4s ${d.toFixed(2)}s forwards"/>`;
   }).join('')).join('');
