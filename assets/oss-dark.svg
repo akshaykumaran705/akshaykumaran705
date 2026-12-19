@@ -12,7 +12,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <text x="32" y="48" class="h" font-size="22">Open source</text><text x="808" y="48" class="s" font-size="13" text-anchor="end">4 repos · 3 open PRs in review</text><g style="opacity:0;animation:in .4s 0.00s forwards">
 <circle cx="40" cy="87" r="6" fill="#3572A5"/>
 <text x="56" y="92" font-size="16" font-weight="600">NousResearch/hermes-agent</text>
-<text x="56" y="110" class="s" font-size="12.5">Python · ★ 274k</text>
+<text x="56" y="110" class="s" font-size="12.5">Python · ★ 275k</text>
 <rect x="468" y="80" width="160" height="10" rx="5" fill="#1b1f1d"/>
 <rect x="468" y="80" width="160.0" height="10" rx="5" fill="#b8f5d0" fill-opacity=".35"/>
 
