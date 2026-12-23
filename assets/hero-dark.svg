@@ -28,5 +28,5 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <g transform="translate(160 202)"><text x="0" y="0" class="a h rot rot0" font-size="19" style="opacity:0;animation:rot 10s 0s infinite">verdict engines</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 2.5s infinite">agent evals</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 5s infinite">distributed systems</text><text x="0" y="0" class="a h rot" font-size="19" style="opacity:0;animation:rot 10s 7.5s infinite">Tripwire</text></g>
 <g transform="translate(38 236)"><circle r="5" fill="#b8f5d0"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
 <circle r="5" fill="none" stroke="#b8f5d0"><animate attributeName="r" values="5;11" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="14" y="4.5" class="s m" font-size="12">live · synced Dec 22 · 220 contributions this year</text></g>
+<text x="14" y="4.5" class="s m" font-size="12">live · synced Dec 23 · 220 contributions this year</text></g>
 </svg>
