@@ -490,7 +490,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 275816,
+      "stars": 275889,
       "lang": "Python",
       "color": "#3572A5",
       "merged": 0,
@@ -508,7 +508,7 @@
     {
       "repo": "google/adk-js",
       "url": "https://github.com/google/adk-js",
-      "stars": 1555,
+      "stars": 1569,
       "lang": "TypeScript",
       "color": "#3178c6",
       "merged": 0,
@@ -517,7 +517,7 @@
     {
       "repo": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 124231,
+      "stars": 124258,
       "lang": "Python",
       "color": "#3572A5",
       "merged": 0,
@@ -577,7 +577,7 @@
   "repos": {
     "akshaykumaran705": {
       "stars": 0,
-      "pushedAt": "2026-12-23T22:56:15Z",
+      "pushedAt": "2026-12-24T06:03:54Z",
       "url": "https://github.com/akshaykumaran705/akshaykumaran705"
     },
     "trawl": {
